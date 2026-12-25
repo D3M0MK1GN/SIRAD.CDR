@@ -10934,5 +10934,1644 @@
             }
         },
         "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:32:46.962467",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26568468",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26568468",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26568468,
+                "fecha_nac": "1999-01-12",
+                "rif": "V265684684",
+                "primer_apellido": "VIRGUEZ",
+                "segundo_apellido": "PALACIOS",
+                "primer_nombre": "EGLIMAR",
+                "segundo_nombre": "PASTORA",
+                "request_date": "2026-11-29T15:32:45.791Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:33:00.071678",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26568468",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26568468",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26568468,
+                "fecha_nac": "1999-01-12",
+                "rif": "V265684684",
+                "primer_apellido": "VIRGUEZ",
+                "segundo_apellido": "PALACIOS",
+                "primer_nombre": "EGLIMAR",
+                "segundo_nombre": "PASTORA",
+                "request_date": "2026-11-29T15:32:58.887Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:33:41.952273",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16404897",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16404897",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16404897,
+                "fecha_nac": "1981-12-25",
+                "rif": "V164048973",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "CABUDARE",
+                    "centro_electoral": "UNIDAD EDUCATIVA ANDRES BELLO"
+                },
+                "primer_apellido": "PEREZ",
+                "segundo_apellido": "GUEDEZ",
+                "primer_nombre": "ANA",
+                "segundo_nombre": "MARIA",
+                "request_date": "2026-11-29T15:33:40.825Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:33:56.310090",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16404897",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16404897",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16404897,
+                "fecha_nac": "1981-12-25",
+                "rif": "V164048973",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "CABUDARE",
+                    "centro_electoral": "UNIDAD EDUCATIVA ANDRES BELLO"
+                },
+                "primer_apellido": "PEREZ",
+                "segundo_apellido": "GUEDEZ",
+                "primer_nombre": "ANA",
+                "segundo_nombre": "MARIA",
+                "request_date": "2026-11-29T15:33:55.236Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:34:26.904104",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "13508981",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=13508981",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 13508981,
+                "fecha_nac": "1978-01-09",
+                "rif": "V135089814",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA  BASICA PIEDRA AZUL"
+                },
+                "primer_apellido": "LUGO",
+                "segundo_apellido": "CASTRO",
+                "primer_nombre": "CARLOS",
+                "segundo_nombre": "RAMON",
+                "request_date": "2026-11-29T15:34:25.731Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:34:32.136616",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "13508981",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=13508981",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 13508981,
+                "fecha_nac": "1978-01-09",
+                "rif": "V135089814",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA  BASICA PIEDRA AZUL"
+                },
+                "primer_apellido": "LUGO",
+                "segundo_apellido": "CASTRO",
+                "primer_nombre": "CARLOS",
+                "segundo_nombre": "RAMON",
+                "request_date": "2026-11-29T15:34:30.985Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:35:01.525978",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "12126634",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=12126634",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 12126634,
+                "fecha_nac": "1973-02-25",
+                "rif": "V121266349",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA OMAIRA SEQUERA SALAS"
+                },
+                "primer_apellido": "PEREZ",
+                "segundo_apellido": "JIMENEZ",
+                "primer_nombre": "ROBINSON",
+                "segundo_nombre": "BELTRAN",
+                "request_date": "2026-11-29T15:35:00.092Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T11:35:08.253107",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "12126634",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=12126634",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 12126634,
+                "fecha_nac": "1973-02-25",
+                "rif": "V121266349",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA OMAIRA SEQUERA SALAS"
+                },
+                "primer_apellido": "PEREZ",
+                "segundo_apellido": "JIMENEZ",
+                "primer_nombre": "ROBINSON",
+                "segundo_nombre": "BELTRAN",
+                "request_date": "2026-11-29T15:35:07.178Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T18:03:59.439367",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "6658879",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=6658879",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 6658879,
+                "fecha_nac": "1959-04-24",
+                "rif": "V066588791",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "CABUDARE",
+                    "centro_electoral": "ESCUELA BOLIVARIANA GENERAL NICOLAS PATIÑO SOSA"
+                },
+                "primer_apellido": "CASTILLO",
+                "primer_nombre": "MORELBA",
+                "segundo_nombre": "JOSEFINA",
+                "request_date": "2026-11-29T22:03:57.764Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T18:04:26.091745",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11429732",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11429732",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11429732,
+                "fecha_nac": "1968-09-05",
+                "rif": "V114297328",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "ESCUELA BOLIVARIANA FRANCISCO DE PAULA BRICEÑO"
+                },
+                "primer_apellido": "TORRES",
+                "segundo_apellido": "PEROZO",
+                "primer_nombre": "REINA",
+                "segundo_nombre": "DEL CARMEN",
+                "request_date": "2026-11-29T22:04:24.574Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T18:04:54.983945",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "6658879",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=6658879",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 6658879,
+                "fecha_nac": "1959-04-24",
+                "rif": "V066588791",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "CABUDARE",
+                    "centro_electoral": "ESCUELA BOLIVARIANA GENERAL NICOLAS PATIÑO SOSA"
+                },
+                "primer_apellido": "CASTILLO",
+                "primer_nombre": "MORELBA",
+                "segundo_nombre": "JOSEFINA",
+                "request_date": "2026-11-29T22:04:53.465Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T18:13:27.521959",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11429732",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11429732",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11429732,
+                "fecha_nac": "1968-09-05",
+                "rif": "V114297328",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "ESCUELA BOLIVARIANA FRANCISCO DE PAULA BRICEÑO"
+                },
+                "primer_apellido": "TORRES",
+                "segundo_apellido": "PEROZO",
+                "primer_nombre": "REINA",
+                "segundo_nombre": "DEL CARMEN",
+                "request_date": "2026-11-29T22:13:25.177Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T18:55:52.754219",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486796",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486796",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486796,
+                "fecha_nac": "1994-12-22",
+                "rif": "V234867969",
+                "primer_apellido": "TERAN",
+                "segundo_apellido": "SUAREZ",
+                "primer_nombre": "JEAN",
+                "segundo_nombre": "CARLOS",
+                "request_date": "2026-11-29T22:55:51.133Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:18:50.340939",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "30895765",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=30895765",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 30895765,
+                "fecha_nac": "0000-00-00",
+                "rif": "V308957655",
+                "primer_apellido": "ARAUJO",
+                "segundo_apellido": "GONZALEZ",
+                "primer_nombre": "EDUARD",
+                "segundo_nombre": "DAVID",
+                "request_date": "2026-11-30T01:18:48.722Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:21:56.247752",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "7429276",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=7429276",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 7429276,
+                "fecha_nac": "1966-09-03",
+                "rif": "V074292761",
+                "cne": {
+                    "estado": "YARACUY",
+                    "municipio": "PE?A",
+                    "parroquia": "YARITAGUA",
+                    "centro_electoral": "ESCUELA BASICA MARIA CLEMENTINA DE BONILLA"
+                },
+                "primer_apellido": "DURAN",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "ALEXIS",
+                "segundo_nombre": "PASTOR",
+                "request_date": "2026-11-30T01:21:54.702Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:22:02.874981",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "7429276",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=7429276",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 7429276,
+                "fecha_nac": "1966-09-03",
+                "rif": "V074292761",
+                "cne": {
+                    "estado": "YARACUY",
+                    "municipio": "PE?A",
+                    "parroquia": "YARITAGUA",
+                    "centro_electoral": "ESCUELA BASICA MARIA CLEMENTINA DE BONILLA"
+                },
+                "primer_apellido": "DURAN",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "ALEXIS",
+                "segundo_nombre": "PASTOR",
+                "request_date": "2026-11-30T01:22:01.286Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:35:32.867717",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16531299",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16531299",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16531299,
+                "fecha_nac": "1984-03-07",
+                "rif": "V165312992",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA OMAIRA SEQUERA SALAS"
+                },
+                "primer_apellido": "REYES",
+                "segundo_apellido": "MAS Y RUBI",
+                "primer_nombre": "ANTONIO",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-11-30T01:35:31.206Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:35:46.687514",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16531299",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16531299",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16531299,
+                "fecha_nac": "1984-03-07",
+                "rif": "V165312992",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA OMAIRA SEQUERA SALAS"
+                },
+                "primer_apellido": "REYES",
+                "segundo_apellido": "MAS Y RUBI",
+                "primer_nombre": "ANTONIO",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-11-30T01:35:45.107Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:36:29.282531",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11599340",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11599340",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11599340,
+                "fecha_nac": "1973-08-21",
+                "rif": "V115993409",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "TAMACA",
+                    "centro_electoral": "ESCUELA BASICA ARTURO USLAR PIETRI"
+                },
+                "primer_apellido": "ARANGUREN",
+                "segundo_apellido": "MORALES",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "TERESA",
+                "request_date": "2026-11-30T01:36:27.649Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:36:35.777177",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11599340",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11599340",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11599340,
+                "fecha_nac": "1973-08-21",
+                "rif": "V115993409",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "TAMACA",
+                    "centro_electoral": "ESCUELA BASICA ARTURO USLAR PIETRI"
+                },
+                "primer_apellido": "ARANGUREN",
+                "segundo_apellido": "MORALES",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "TERESA",
+                "request_date": "2026-11-30T01:36:34.013Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:37:17.771972",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486796",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486796",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486796,
+                "fecha_nac": "1994-12-22",
+                "rif": "V234867969",
+                "primer_apellido": "TERAN",
+                "segundo_apellido": "SUAREZ",
+                "primer_nombre": "JEAN",
+                "segundo_nombre": "CARLOS",
+                "request_date": "2026-11-30T01:37:16.228Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-29T21:37:27.762118",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486796",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486796",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486796,
+                "fecha_nac": "1994-12-22",
+                "rif": "V234867969",
+                "primer_apellido": "TERAN",
+                "segundo_apellido": "SUAREZ",
+                "primer_nombre": "JEAN",
+                "segundo_nombre": "CARLOS",
+                "request_date": "2026-11-30T01:37:26.121Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T22:44:04.463353",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "9409015",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=9409015",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 9409015,
+                "fecha_nac": "1965-02-10",
+                "rif": "V094090152",
+                "cne": {
+                    "estado": "PORTUGUESA",
+                    "municipio": "ARAURE",
+                    "parroquia": "ARAURE",
+                    "centro_electoral": "ESCUELA ESTADAL CONCENTRADA NUMERO 161"
+                },
+                "primer_apellido": "HURTADO",
+                "primer_nombre": "NORIS",
+                "segundo_nombre": "DEL CARMEN",
+                "request_date": "2026-12-01T02:44:03.138Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T22:45:44.813720",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "27663061",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=27663061",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 27663061,
+                "fecha_nac": "2000-01-30",
+                "rif": "V276630616",
+                "primer_apellido": "ZARRAGA",
+                "segundo_apellido": "BRITO",
+                "primer_nombre": "ROXANA",
+                "segundo_nombre": "YOHIRIS",
+                "request_date": "2026-12-01T02:45:43.021Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T23:51:53.756814",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "24397721",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=24397721",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 24397721,
+                "fecha_nac": "1990-07-31",
+                "rif": "V243977211",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "CABUDARE",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL FRANCISCO JOSE ROJAS"
+                },
+                "primer_apellido": "CARO",
+                "segundo_apellido": "RODRIGUEZ",
+                "primer_nombre": "LEONEL",
+                "segundo_nombre": "ANTONIO",
+                "request_date": "2026-12-01T03:51:52.430Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T23:54:05.170443",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486574",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486574",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486574,
+                "fecha_nac": "1993-08-11",
+                "rif": "V234865745",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "AGUILAR",
+                "segundo_apellido": "ESCALONA",
+                "primer_nombre": "ROSMARY",
+                "segundo_nombre": "DANIELA",
+                "request_date": "2026-12-01T03:54:03.733Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T23:58:00.974486",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486574",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486574",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486574,
+                "fecha_nac": "1993-08-11",
+                "rif": "V234865745",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "AGUILAR",
+                "segundo_apellido": "ESCALONA",
+                "primer_nombre": "ROSMARY",
+                "segundo_nombre": "DANIELA",
+                "request_date": "2026-12-01T03:57:59.640Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-11-30T23:58:13.900954",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23486573",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23486573",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23486573,
+                "fecha_nac": "1991-09-03",
+                "rif": "V234865737",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "ESCUELA BASICA NACIONAL LOS RASTROJOS"
+                },
+                "primer_apellido": "MANSILLA",
+                "segundo_apellido": "DAVILA",
+                "primer_nombre": "STEFANY",
+                "segundo_nombre": "CAROLINA",
+                "request_date": "2026-12-01T03:58:12.543Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-01T00:01:05.942551",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15404897",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15404897",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15404897,
+                "fecha_nac": "1982-05-27",
+                "rif": "V154048975",
+                "cne": {
+                    "estado": "DTTO. CAPITAL",
+                    "municipio": "LIBERTADOR",
+                    "parroquia": "CARICUAO",
+                    "centro_electoral": "COLEGIO SAN AGUSTIN"
+                },
+                "primer_apellido": "CARABALLO",
+                "segundo_apellido": "GONZALEZ",
+                "primer_nombre": "BEATRIZ",
+                "segundo_nombre": "DEL CARMEN",
+                "request_date": "2026-12-01T04:01:04.649Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T11:59:23.959426",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "19640561",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=19640561",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 19640561,
+                "fecha_nac": "1990-03-03",
+                "rif": "V196405611",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "CATEDRAL",
+                    "centro_electoral": "UNIDAD EDUCATIVA CERRO MACUTO"
+                },
+                "primer_apellido": "ALVARADO",
+                "segundo_apellido": "PRADO",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "ELENA",
+                "request_date": "2026-12-02T15:59:23.450Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T12:00:21.398862",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "19640561",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=19640561",
+        "error": "HTTPConnectionPool(host='api.cedula.com.ve', port=80): Max retries exceeded with url: /api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=19640561 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A9E22F04D0>, 'Connection to api.cedula.com.ve timed out. (connect timeout=30)'))",
+        "success": false
+    },
+    {
+        "timestamp": "2026-12-02T12:00:31.278801",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "19640561",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=19640561",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 19640561,
+                "fecha_nac": "1990-03-03",
+                "rif": "V196405611",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "CATEDRAL",
+                    "centro_electoral": "UNIDAD EDUCATIVA CERRO MACUTO"
+                },
+                "primer_apellido": "ALVARADO",
+                "segundo_apellido": "PRADO",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "ELENA",
+                "request_date": "2026-12-02T16:00:30.708Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T12:00:44.008525",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "19640561",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=19640561",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 19640561,
+                "fecha_nac": "1990-03-03",
+                "rif": "V196405611",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "CATEDRAL",
+                    "centro_electoral": "UNIDAD EDUCATIVA CERRO MACUTO"
+                },
+                "primer_apellido": "ALVARADO",
+                "segundo_apellido": "PRADO",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "ELENA",
+                "request_date": "2026-12-02T16:00:43.432Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T14:39:20.969382",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26398521",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26398521",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26398521,
+                "fecha_nac": "1998-02-10",
+                "rif": "V263985210",
+                "primer_apellido": "HERNANDEZ",
+                "segundo_apellido": "CANELON",
+                "primer_nombre": "YORGELIS",
+                "segundo_nombre": "ANDREINA",
+                "request_date": "2026-12-02T18:39:20.567Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T14:39:24.962721",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26398521",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26398521",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26398521,
+                "fecha_nac": "1998-02-10",
+                "rif": "V263985210",
+                "primer_apellido": "HERNANDEZ",
+                "segundo_apellido": "CANELON",
+                "primer_nombre": "YORGELIS",
+                "segundo_nombre": "ANDREINA",
+                "request_date": "2026-12-02T18:39:24.555Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:46:52.326710",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16752761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16752761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16752761,
+                "fecha_nac": "1982-07-18",
+                "rif": "V167527619",
+                "cne": {
+                    "estado": "PORTUGUESA",
+                    "municipio": "OSPINO",
+                    "parroquia": "APARICION",
+                    "centro_electoral": "ESCUELA MAMARIA"
+                },
+                "primer_apellido": "HIDALGO",
+                "segundo_apellido": "BLANCO",
+                "primer_nombre": "LELIS",
+                "segundo_nombre": "COROMOTO",
+                "request_date": "2026-12-02T19:46:50.936Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:47:00.202421",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "16752761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=16752761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 16752761,
+                "fecha_nac": "1982-07-18",
+                "rif": "V167527619",
+                "cne": {
+                    "estado": "PORTUGUESA",
+                    "municipio": "OSPINO",
+                    "parroquia": "APARICION",
+                    "centro_electoral": "ESCUELA MAMARIA"
+                },
+                "primer_apellido": "HIDALGO",
+                "segundo_apellido": "BLANCO",
+                "primer_nombre": "LELIS",
+                "segundo_nombre": "COROMOTO",
+                "request_date": "2026-12-02T19:46:58.897Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:47:48.127605",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "22333616",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=22333616",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 22333616,
+                "fecha_nac": "1994-12-10",
+                "rif": "V223336163",
+                "primer_apellido": "ROMERO",
+                "segundo_apellido": "RODRIGUEZ",
+                "primer_nombre": "RONALD",
+                "segundo_nombre": "MANUEL",
+                "request_date": "2026-12-02T19:47:46.854Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:47:55.911048",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "22333616",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=22333616",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 22333616,
+                "fecha_nac": "1994-12-10",
+                "rif": "V223336163",
+                "primer_apellido": "ROMERO",
+                "segundo_apellido": "RODRIGUEZ",
+                "primer_nombre": "RONALD",
+                "segundo_nombre": "MANUEL",
+                "request_date": "2026-12-02T19:47:54.730Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:52:59.318825",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "124367537",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=124367537",
+        "error": "HTTPConnectionPool(host='api.cedula.com.ve', port=80): Max retries exceeded with url: /api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=124367537 (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x000002A9E222C350>: Failed to resolve 'api.cedula.com.ve' ([Errno 11001] getaddrinfo failed)\"))",
+        "success": false
+    },
+    {
+        "timestamp": "2026-12-02T15:53:26.242515",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "124367537",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=124367537",
+        "resultado_api": {
+            "error": true,
+            "data": false,
+            "error_str": "RECORD_NOT_FOUND"
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:53:35.889860",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "124367537",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=124367537",
+        "resultado_api": {
+            "error": true,
+            "data": false,
+            "error_str": "RECORD_NOT_FOUND"
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:53:42.205037",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "12436753",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=12436753",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 12436753,
+                "fecha_nac": "1975-03-15",
+                "rif": "V124367537",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "IRIBARREN",
+                    "parroquia": "LA CONCEPCION",
+                    "centro_electoral": "ESCUELA STELLA CECHINI"
+                },
+                "primer_apellido": "GARCIA",
+                "segundo_apellido": "HERRERA",
+                "primer_nombre": "YSAMAR",
+                "segundo_nombre": "CAROLINA",
+                "request_date": "2026-12-02T19:53:41.009Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:56:18.344876",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11162881",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11162881",
+        "error": "HTTPConnectionPool(host='api.cedula.com.ve', port=80): Max retries exceeded with url: /api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11162881 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000002A9E22F24B0>, 'Connection to api.cedula.com.ve timed out. (connect timeout=30)'))",
+        "success": false
+    },
+    {
+        "timestamp": "2026-12-02T15:56:54.448639",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11162881",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11162881",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11162881,
+                "fecha_nac": "1968-03-25",
+                "rif": "V111628811",
+                "cne": {
+                    "estado": "MIRANDA",
+                    "municipio": "INDEPENDENCIA",
+                    "parroquia": "STA TERESA DEL TUY",
+                    "centro_electoral": "ESCUELA BASICA NACIONAL 24 DE JUNIO"
+                },
+                "primer_apellido": "PEREZ",
+                "primer_nombre": "RODOLFO",
+                "segundo_nombre": "VIDAL",
+                "request_date": "2026-12-02T19:56:52.792Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:57:00.738348",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "11162881",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=11162881",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 11162881,
+                "fecha_nac": "1968-03-25",
+                "rif": "V111628811",
+                "cne": {
+                    "estado": "MIRANDA",
+                    "municipio": "INDEPENDENCIA",
+                    "parroquia": "STA TERESA DEL TUY",
+                    "centro_electoral": "ESCUELA BASICA NACIONAL 24 DE JUNIO"
+                },
+                "primer_apellido": "PEREZ",
+                "primer_nombre": "RODOLFO",
+                "segundo_nombre": "VIDAL",
+                "request_date": "2026-12-02T19:56:58.366Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:57:26.839509",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15216073",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15216073",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15216073,
+                "fecha_nac": "1981-10-15",
+                "rif": "V152160735",
+                "cne": {
+                    "estado": "TRUJILLO",
+                    "municipio": "CANDELARIA",
+                    "parroquia": "ARNOLDO GABALDON",
+                    "centro_electoral": "ESCUELA BOLIVARIANA MINAS DE MONAY"
+                },
+                "primer_apellido": "ROMAN",
+                "segundo_apellido": "GONZALEZ",
+                "primer_nombre": "YOSMAR",
+                "segundo_nombre": "ANTONIO",
+                "request_date": "2026-12-02T19:57:25.642Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:57:38.227292",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15216073",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15216073",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15216073,
+                "fecha_nac": "1981-10-15",
+                "rif": "V152160735",
+                "cne": {
+                    "estado": "TRUJILLO",
+                    "municipio": "CANDELARIA",
+                    "parroquia": "ARNOLDO GABALDON",
+                    "centro_electoral": "ESCUELA BOLIVARIANA MINAS DE MONAY"
+                },
+                "primer_apellido": "ROMAN",
+                "segundo_apellido": "GONZALEZ",
+                "primer_nombre": "YOSMAR",
+                "segundo_nombre": "ANTONIO",
+                "request_date": "2026-12-02T19:57:37.013Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:57:58.611747",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23138592",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23138592",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23138592,
+                "fecha_nac": "1994-06-21",
+                "rif": "V231385920",
+                "cne": {
+                    "estado": "TACHIRA",
+                    "municipio": "CARDENAS",
+                    "parroquia": "AMENODORO RANGEL LAMUS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL LICEO LIBERTADOR"
+                },
+                "primer_apellido": "MEJIA",
+                "segundo_apellido": "ANGEL",
+                "primer_nombre": "YONATHAN",
+                "segundo_nombre": "ALEXANDER",
+                "request_date": "2026-12-02T19:57:56.921Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-02T15:58:04.280622",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "23138592",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=23138592",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 23138592,
+                "fecha_nac": "1994-06-21",
+                "rif": "V231385920",
+                "cne": {
+                    "estado": "TACHIRA",
+                    "municipio": "CARDENAS",
+                    "parroquia": "AMENODORO RANGEL LAMUS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL LICEO LIBERTADOR"
+                },
+                "primer_apellido": "MEJIA",
+                "segundo_apellido": "ANGEL",
+                "primer_nombre": "YONATHAN",
+                "segundo_nombre": "ALEXANDER",
+                "request_date": "2026-12-02T19:58:01.583Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:07:04.194732",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15886271",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15886271",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15886271,
+                "fecha_nac": "1982-04-10",
+                "rif": "V158862715",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "PERAZA",
+                "segundo_apellido": "MENDOZA",
+                "primer_nombre": "JACKSON",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-10T20:07:04.274Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:07:16.576266",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15886271",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15886271",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15886271,
+                "fecha_nac": "1982-04-10",
+                "rif": "V158862715",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "PERAZA",
+                "segundo_apellido": "MENDOZA",
+                "primer_nombre": "JACKSON",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-10T20:07:16.645Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:08:19.571322",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "13796019",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=13796019",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 13796019,
+                "fecha_nac": "1978-12-11",
+                "rif": "V137960199",
+                "cne": {
+                    "estado": "YARACUY",
+                    "municipio": "BOLIVAR",
+                    "parroquia": "AROA",
+                    "centro_electoral": "ESCUELA TECNICA AGROPECUARIA MINAS DE AROA"
+                },
+                "primer_apellido": "GONZALEZ",
+                "segundo_apellido": "CALVO",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "YNDIRA",
+                "request_date": "2026-12-10T20:08:19.649Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:08:27.326301",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "13796019",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=13796019",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 13796019,
+                "fecha_nac": "1978-12-11",
+                "rif": "V137960199",
+                "cne": {
+                    "estado": "YARACUY",
+                    "municipio": "BOLIVAR",
+                    "parroquia": "AROA",
+                    "centro_electoral": "ESCUELA TECNICA AGROPECUARIA MINAS DE AROA"
+                },
+                "primer_apellido": "GONZALEZ",
+                "segundo_apellido": "CALVO",
+                "primer_nombre": "MARIA",
+                "segundo_nombre": "YNDIRA",
+                "request_date": "2026-12-10T20:08:27.415Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:08:40.974952",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "25148640",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=25148640",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 25148640,
+                "fecha_nac": "1995-05-20",
+                "rif": "V251486405",
+                "primer_apellido": "PEREZ",
+                "segundo_apellido": "GARCIA",
+                "primer_nombre": "JOSE",
+                "segundo_nombre": "ANGEL",
+                "request_date": "2026-12-10T20:08:41.050Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:09:32.601008",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15425811",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15425811",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15425811,
+                "fecha_nac": "1981-12-11",
+                "rif": "V154258112",
+                "cne": {
+                    "estado": "PORTUGUESA",
+                    "municipio": "SUCRE",
+                    "parroquia": "BISCUCUY",
+                    "centro_electoral": "ESCUELA ROMULO GALLEGOS"
+                },
+                "primer_apellido": "LINAREZ",
+                "segundo_apellido": "LOPEZ",
+                "primer_nombre": "ASDRUBAL",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-10T20:09:32.689Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-10T16:09:36.893159",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "15425811",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=15425811",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 15425811,
+                "fecha_nac": "1981-12-11",
+                "rif": "V154258112",
+                "cne": {
+                    "estado": "PORTUGUESA",
+                    "municipio": "SUCRE",
+                    "parroquia": "BISCUCUY",
+                    "centro_electoral": "ESCUELA ROMULO GALLEGOS"
+                },
+                "primer_apellido": "LINAREZ",
+                "segundo_apellido": "LOPEZ",
+                "primer_nombre": "ASDRUBAL",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-10T20:09:36.983Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:15:56.967375",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:15:56.896Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:16:02.091218",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:16:02.051Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:16:26.014289",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:16:25.972Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:25:44.343734",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:25:44.300Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:25:49.559154",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:25:49.506Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-11T13:25:58.338594",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "21503761",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=21503761",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 21503761,
+                "fecha_nac": "1994-02-26",
+                "rif": "V215037610",
+                "cne": {
+                    "estado": "LARA",
+                    "municipio": "PALAVECINO",
+                    "parroquia": "JOSE G. BASTIDAS",
+                    "centro_electoral": "UNIDAD EDUCATIVA NACIONAL  LA PIEDAD"
+                },
+                "primer_apellido": "YEPEZ",
+                "segundo_apellido": "MARTINEZ",
+                "primer_nombre": "JONNY",
+                "segundo_nombre": "JOSE",
+                "request_date": "2026-12-11T17:25:58.298Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-12T20:48:26.221061",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26049102",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26049102",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26049102,
+                "fecha_nac": "1997-11-06",
+                "rif": "V260491020",
+                "primer_apellido": "SALGADO",
+                "segundo_apellido": "CASTELLANO",
+                "primer_nombre": "MANUEL",
+                "segundo_nombre": "ANTONIO",
+                "request_date": "2026-12-13T00:48:26.493Z"
+            }
+        },
+        "success": true
+    },
+    {
+        "timestamp": "2026-12-12T20:48:31.842998",
+        "nacionalidad_consultada": "V",
+        "cedula_consultada": "26049102",
+        "url_completa": "http://api.cedula.com.ve/api/v1?app_id=9314&token=15f625d3f55b6749c7a54c54b6235c98&nacionalidad=V&cedula=26049102",
+        "resultado_api": {
+            "error": false,
+            "error_str": false,
+            "data": {
+                "nacionalidad": "V",
+                "cedula": 26049102,
+                "fecha_nac": "1997-11-06",
+                "rif": "V260491020",
+                "primer_apellido": "SALGADO",
+                "segundo_apellido": "CASTELLANO",
+                "primer_nombre": "MANUEL",
+                "segundo_nombre": "ANTONIO",
+                "request_date": "2026-12-13T00:48:31.994Z"
+            }
+        },
+        "success": true
     }
 ]

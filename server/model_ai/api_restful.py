@@ -676,7 +676,6 @@ async def analizar_registros_db(request: AnalizarRegistrosDBRequest):
         print(f"[ERROR] analizar-registros-db: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
-
 if __name__ == "__main__":
     print("[LOG] 🚀 Iniciando TER-System OSINT API...")
     print("[LOG] 📍 Servidor corriendo en: http://localhost:8001")

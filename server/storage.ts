@@ -1581,20 +1581,49 @@ export class DatabaseStorage implements IStorage {
     const registros = await this.getRegistrosComunicacionByExperticiaId(experticiaId);
     if (registros.length === 0) return [];
 
-    // Agrupar filas por el número analizado (abonadoA)
+    // Agrupar filas por el abonado analizado (abonadoAId). Antes se agrupaba por
+    // el texto de abonadoA, y así cada contacto que llamaba al número analizado
+    // (llamada entrante: A = contacto, B = abonado) se convertía en un "abonado".
+    // Si una fila no tiene abonadoAId, se agrupa por el texto de abonadoA.
     const grupos = new Map<string, RegistroComunicacion[]>();
     for (const registro of registros) {
-      const key = registro.abonadoA;
+      const key = registro.abonadoAId != null ? `id:${registro.abonadoAId}` : `num:${registro.abonadoA}`;
       if (!grupos.has(key)) grupos.set(key, []);
       grupos.get(key)!.push(registro);
     }
 
+    // Misma normalización que normalizar_numero() de identify_bts.py: los
+    // registros se guardan ya normalizados, el número de persona_telefonos no.
+    const normalizarNumero = (valor: string | null | undefined): string => {
+      let s = (valor || "").trim();
+      if (s.endsWith(".0")) s = s.slice(0, -2);
+      if (s.startsWith("199")) s = "426" + s.slice(3);
+      else if (s.startsWith("158")) s = "416" + s.slice(3);
+      if (s.startsWith("58") && s.length === 12 && /^\d+$/.test(s)) s = s.slice(2);
+      if (s.startsWith("0")) s = s.slice(1);
+      return s;
+    };
+
     const resultado: any[] = [];
-    for (const [numero, filas] of Array.from(grupos.entries())) {
-      // Top 10 de contactos más frecuentes (abonadoB) por cantidad de eventos
+    for (const filas of Array.from(grupos.values())) {
+      // Fila de referencia y teléfono del abonado analizado
+      const filaRef = filas.find((f: RegistroComunicacion) => f.abonadoAId || f.expedienteSujetoId) || filas[0];
+      let telefono: PersonaTelefono | undefined;
+      if (filaRef.abonadoAId) {
+        [telefono] = await db
+          .select()
+          .from(personaTelefonos)
+          .where(eq(personaTelefonos.id, filaRef.abonadoAId));
+      }
+      const numero = normalizarNumero(telefono?.numero || filaRef.abonadoA);
+
+      // Top 10 de contactos más frecuentes por cantidad de eventos. El contacto
+      // es el "otro extremo" de cada registro (igual que CONTACTO en
+      // identify_bts.py): abonadoB si el abonado analizado es A, abonadoA si es B.
       const conteo = new Map<string, number>();
       for (const fila of filas) {
-        const contacto = (fila.abonadoB || "").trim();
+        const esAbonadoA = normalizarNumero(fila.abonadoA) === numero;
+        const contacto = ((esAbonadoA ? fila.abonadoB : fila.abonadoA) || "").trim();
         if (!contacto) continue;
         conteo.set(contacto, (conteo.get(contacto) || 0) + 1);
       }
@@ -1604,7 +1633,6 @@ export class DatabaseStorage implements IStorage {
         .map(([numeroContacto, cantidad]) => ({ numero: numeroContacto, cantidad }));
 
       // Datos filiatorios del abonado analizado
-      const filaRef = filas.find((f: RegistroComunicacion) => f.abonadoAId || f.expedienteSujetoId) || filas[0];
       let statusLinea = "";
       let fechaActivacion = "";
       let correo = "";
@@ -1615,15 +1643,9 @@ export class DatabaseStorage implements IStorage {
       let fechaDeNacimiento = "";
       let direccion = "";
 
-      if (filaRef.abonadoAId) {
-        const [telefono] = await db
-          .select()
-          .from(personaTelefonos)
-          .where(eq(personaTelefonos.id, filaRef.abonadoAId));
-        if (telefono) {
-          statusLinea = telefono.statusLinea || "";
-          fechaActivacion = telefono.fechaActivacion || "";
-        }
+      if (telefono) {
+        statusLinea = telefono.statusLinea || "";
+        fechaActivacion = telefono.fechaActivacion || "";
       }
 
       if (filaRef.expedienteSujetoId) {
